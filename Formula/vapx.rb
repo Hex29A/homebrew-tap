@@ -2,28 +2,28 @@
 class Vapx < Formula
   desc "Axis camera management CLI via VAPIX"
   homepage "https://vapx.29a.se"
-  version "0.41.0"
+  version "0.41.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Hex29A/vapx/releases/download/v0.41.0/vapx-aarch64-apple-darwin"
-      sha256 "e870414813689feb5b2384a1ad1b4b34b05cc94cfbaf6177d8a08bf43a0b0c56"
+      url "https://github.com/Hex29A/vapx/releases/download/v0.41.1/vapx-aarch64-apple-darwin"
+      sha256 "afdf10e102100f472d317f9d61d883a5c5d2002355f48a36bf52c0e8c610e7ff"
     end
     on_intel do
-      url "https://github.com/Hex29A/vapx/releases/download/v0.41.0/vapx-x86_64-apple-darwin"
-      sha256 "6712ae013d708c584fcfc8ed73d04b94952a898cc670e061b3d13504fcd541d3"
+      url "https://github.com/Hex29A/vapx/releases/download/v0.41.1/vapx-x86_64-apple-darwin"
+      sha256 "872ca3e41b96c7d656d9b69e8677fb5955e1cfdc5536e6fda6bc02d751ae0b88"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Hex29A/vapx/releases/download/v0.41.0/vapx-aarch64-unknown-linux-musl"
-      sha256 "e4c01b4fe2a95d9df9d3035dc66f28f45563907d1c1f560b73123136e65fe111"
+      url "https://github.com/Hex29A/vapx/releases/download/v0.41.1/vapx-aarch64-unknown-linux-musl"
+      sha256 "ca0b98eacdae72d3633a55b90b8576108be24434b8f97008824f6c9cbc5519c2"
     end
     on_intel do
-      url "https://github.com/Hex29A/vapx/releases/download/v0.41.0/vapx-x86_64-unknown-linux-musl"
-      sha256 "42fb2ebe26f035b418f2a73fec011fc239748e173bb5574f03f060f415df07ad"
+      url "https://github.com/Hex29A/vapx/releases/download/v0.41.1/vapx-x86_64-unknown-linux-musl"
+      sha256 "d8f830b3811c67d979b8f27a4ff28c6a0f792134b8dc2753ff051b4fb18b6438"
     end
   end
 
